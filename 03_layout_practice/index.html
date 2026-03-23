@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CSSでレイアウトしてみよう">
+    <title>レイアウト課題</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>レイアウト制作課題</h1>
+    
+        <h2>課題01：ボックスの中央ぞろえ</h2>
+        <div class="bg">
+            <div class="box01">box01</div>
+        </div>
+
+        <h2>課題02：ボックスの右ぞろえ</h2>
+        <div class="bg">
+            <div class="box02">box02</div>
+        </div>
+
+        <h2>課題03：インライン要素の横並びと中央ぞろえ</h2>
+        <div class="bg">
+            <nav class="menu__list">
+                <a class="menu__item" href="">ナビ01</a>
+                <a class="menu__item" href="">ナビ02</a>
+                <a class="menu__item" href="">ナビ03</a>
+                <a class="menu__item" href="">ナビ04</a>
+            </nav>
+        </div>
+
+        <h2>課題04：インラインブロック要素の横並びと中央ぞろえ</h2>
+        <div class="bg">
+            <nav class="inlineBlock__list">
+               <p class="inlineBlock__item">インラインブロック01</p>
+               <p class="inlineBlock__item">インラインブロック02</p>
+               <p class="inlineBlock__item">インラインブロック03</p>
+               <p class="inlineBlock__item">インラインブロック04</p>
+            </nav>
+        </div>
+
+        <h2>課題05：フレックスボックスによるブロック要素の横並び</h2>
+        <div class="bg">
+            <ul class="block__list">
+               <li class="block__item">ブロック01</li>
+               <li class="block__item">ブロック02</li>
+               <li class="block__item">ブロック03</li>
+               <li class="block__item">ブロック04</li>
+            </ul>
+        </div>
+
+        <h2>課題06：画像とテキストの横並び</h2>
+        <div class="bg">
+            <div class="flexBox">
+                <div class="flexBox__left">
+                    <img class="flexBox__img" src="images/bg@2x.jpg" alt="画像">
+                </div>
+                <div class="flexBox__right">
+                    <h3 class="flexBox__topic">画像と説明文を横並びにする</h3>
+                    <p class="flexBox__txt">左右に画像とテキストを配置するレイアウトは良く登場するレイアウトです。<br>
+                    たくさん練習して横並びのレイアウトに慣れましょう。</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>課題07：画像に疑似要素を配置する</h2>
+        <div class="bg">
+            <div class="imgBox">
+                <p class="imgBox__img"><img src="images/bg@2x.jpg" alt="画像"></p>
+                <p class="imgBox__txt">疑似要素をブロック要素に変換して、<br>
+                    positionを使った配置ができるようになりましょう。</p>
+            </div>
+        </div>
+</body>
+</html>
